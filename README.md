@@ -1,10 +1,14 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Courier+New&size=22&duration=2200&pause=800&color=00FF41&center=true&vCenter=true&width=1000&height=110&lines=Ishaan+Kumar+%7C+AI+%26+Systems+Engineer;Privacy-preserving+ML+%2B+applied+crypto+%2B+AI+agents;BCA+(AI+%26+ML)+%40+Bennett+University" alt="Ishaan Kumar — AI and Systems Engineer" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=110&color=gradient&section=header" alt="" />
+
+<img src="https://readme-typing-svg.demolab.com?font=Courier+New&size=22&duration=2200&pause=800&color=00FF41&center=true&vCenter=true&width=1000&height=145&lines=Ishaan+Kumar+%7C+AI+%26+Systems+Engineer;Measure+it.+Secure+it.+Ship+it.;Privacy-preserving+ML+%2B+applied+crypto+%2B+AI+agents;Trustworthy+AI+systems+%7C+agents+%2B+security" alt="Ishaan Kumar — AI and Systems Engineer. Measure it. Secure it. Ship it." />
 
 ### Building trustworthy AI systems — agents you can test, cache safely, and actually secure.
 
-BCA (AI & ML) @ Bennett University · Focused on **privacy-preserving ML, applied cryptography & AI-agent security**
+Systems engineer working at the intersection of **privacy-preserving ML, applied cryptography & AI-agent security**.
+<br />
+*Measure it. Secure it. Ship it.*
 
 **Open to SDE / ML internships and collaborations in systems × security.**
 
@@ -38,23 +42,35 @@ BCA (AI & ML) @ Bennett University · Focused on **privacy-preserving ML, applie
 
 ## About
 
-- 🎓 **BCA (AI & ML), Bennett University** — building at the intersection of ML systems, security, and agents
+- 🧭 Building at the intersection of **ML systems, security, and agents** — the unglamorous spots where AI either earns trust or loses it
 - 🔐 **Current focus:** privacy-preserving ML & fully homomorphic encryption (FHE), deterministic testing/evaluation of AI agents, and policy enforcement for agent tool use
 - 🛠️ **How I work:** ship measurable systems — every featured project below carries tests, a benchmark, a live demo, or a published package you can check yourself
 - 🌐 **Portfolio:** [ik123a.github.io](https://ik123a.github.io)
+
+```bash
+$ whoami
+ishaan-kumar — AI & systems engineer
+$ cat ./principles.txt
+measure it · secure it · ship it
+$ ./verify --everything
+trueplumb    ✓ 91,182 traces · 0 disagreements
+ColdChain    ✓ 143 tests · deterministic gate
+agenttest    ✓ published on PyPI
+kairon-cache ✓ published on PyPI
+```
 
 ## Featured work
 
 | Project | What it is | Stack · proof |
 |---|---|---|
-| **[trueplumb](https://github.com/ik123a/trueplumb)** | Vendor-neutral **conformance testbed for AI-agent safety controls**. Judge-free by design: policies are checked by linear temporal logic compiled to deterministic automata — **zero LLM calls in the scoring path**, with detection *and* false-positive rates reported together. | Python · LTL · MIT — 91,182-trace differential test vs. an independent implementation, 0 disagreements ([repo](https://github.com/ik123a/trueplumb#what-verified-means-here)) |
-| **[agenttest](https://github.com/ik123a/agenttest)** | **pytest for AI agents** — deterministic, replayable end-to-end tests for non-deterministic systems: tool mocking, memory assertions, output validation, trace recording & replay. Works with LangChain, LlamaIndex, or custom agents. | Python · pytest · MIT — [published on PyPI](https://pypi.org/project/agenttest/) (`pip install agenttest`) |
-| **[VaultMind](https://github.com/ik123a/VaultMind)** | **Offline-first policy decision point for AI coding agents**: local MCP gateway, `policy.yaml` policy-as-code, immutable audit trail, sandbox execution — so sensitive code never has to leave the perimeter. | TypeScript · MCP · SQLite · MIT |
-| **[Kairon](https://github.com/ik123a/Kairon)** | **Causally-aware semantic cache** for RAG/LLM apps. Instead of returning a cached answer on similarity alone, it revalidates the causal preconditions that made the answer correct — and predicts when a cached result is about to go stale. | Python · FAISS · FastAPI · MIT — [on PyPI](https://pypi.org/project/kairon-cache/) (`pip install kairon-cache`) |
-| **[ca-he](https://github.com/ik123a/ca-he)** | **Homomorphic encryption via reversible cellular automata**: second-order CA evolution with evolutionary (NSGA-II) rule search, a Rust engine with Python bindings, NIST SP 800-22 randomness checks, and a Solidity rule registry. | Rust · Python · Solidity |
-| **[ColdChain Rescue](https://github.com/ik123a/coldchain-platform)** | **Live cold-chain digital twin** (CBCA301 capstone, Bennett University): detects temperature excursions in moving vehicles, diagnoses the cause with six *deterministic* agents (no LLM in the operational path), requires human approval, and verifies recovery before an incident closes. | Next.js 15 · FastAPI · WebSocket · MIT — 143/143 backend tests behind a deterministic acceptance gate |
-| **[Rankace](https://github.com/ik123a/Rankace)** | **SEO intelligence & search-visibility platform**: robots-compliant crawler (with SSRF defence), technical audit, NLP search-intent classification, competitor gap analysis, AI-search-readiness scoring, a Manifest V3 browser extension, and PDF reports. | Next.js 14 · FastAPI · scikit-learn · MIT — 29 tests |
-| **[private_agent](https://github.com/ik123a/private_agent)** | **Local-first AI agent workspace**: FastAPI + SQLite backend with an Obsidian-style UI — durable runs, Ollama-first model routing, tool approvals, MCP servers, local memory, plus Windows desktop & terminal assistants. | Python · FastAPI · SQLite · MIT |
+| **[🧪 trueplumb](https://github.com/ik123a/trueplumb)** | Vendor-neutral **conformance testbed for AI-agent safety controls**. Judge-free by design: policies are checked by linear temporal logic compiled to deterministic automata — **zero LLM calls in the scoring path**, with detection *and* false-positive rates reported together. | Python · LTL · MIT — 91,182-trace differential test vs. an independent implementation, 0 disagreements ([repo](https://github.com/ik123a/trueplumb#what-verified-means-here)) |
+| **[🧫 agenttest](https://github.com/ik123a/agenttest)** | **pytest for AI agents** — deterministic, replayable end-to-end tests for non-deterministic systems: tool mocking, memory assertions, output validation, trace recording & replay. Works with LangChain, LlamaIndex, or custom agents. | Python · pytest · MIT — [published on PyPI](https://pypi.org/project/agenttest/) (`pip install agenttest`) |
+| **[🔐 VaultMind](https://github.com/ik123a/VaultMind)** | **Offline-first policy decision point for AI coding agents**: local MCP gateway, `policy.yaml` policy-as-code, immutable audit trail, sandbox execution — so sensitive code never has to leave the perimeter. | TypeScript · MCP · SQLite · MIT |
+| **[💾 Kairon](https://github.com/ik123a/Kairon)** | **Causally-aware semantic cache** for RAG/LLM apps. Instead of returning a cached answer on similarity alone, it revalidates the causal preconditions that made the answer correct — and predicts when a cached result is about to go stale. | Python · FAISS · FastAPI · MIT — [on PyPI](https://pypi.org/project/kairon-cache/) (`pip install kairon-cache`) |
+| **[🧬 ca-he](https://github.com/ik123a/ca-he)** | **Homomorphic encryption via reversible cellular automata**: second-order CA evolution with evolutionary (NSGA-II) rule search, a Rust engine with Python bindings, NIST SP 800-22 randomness checks, and a Solidity rule registry. | Rust · Python · Solidity |
+| **[🚚 ColdChain Rescue](https://github.com/ik123a/coldchain-platform)** | **Live cold-chain digital twin:** detects temperature excursions in moving vehicles, diagnoses the cause with six *deterministic* agents (no LLM in the operational path), requires human approval, and verifies recovery before an incident closes. | Next.js 15 · FastAPI · WebSocket · MIT — 143/143 backend tests behind a deterministic acceptance gate |
+| **[📈 Rankace](https://github.com/ik123a/Rankace)** | **SEO intelligence & search-visibility platform**: robots-compliant crawler (with SSRF defence), technical audit, NLP search-intent classification, competitor gap analysis, AI-search-readiness scoring, a Manifest V3 browser extension, and PDF reports. | Next.js 14 · FastAPI · scikit-learn · MIT — 29 tests |
+| **[🤖 private_agent](https://github.com/ik123a/private_agent)** | **Local-first AI agent workspace**: FastAPI + SQLite backend with an Obsidian-style UI — durable runs, Ollama-first model routing, tool approvals, MCP servers, local memory, plus Windows desktop & terminal assistants. | Python · FastAPI · SQLite · MIT |
 
 ## Proof, not promises
 
@@ -121,6 +137,10 @@ Selected verification, as documented in each project's own README (the source of
 
 **Systems & security:** applied cryptography / FHE · policy engines · sandboxing · Docker · GitHub Actions
 
+<p align="center">
+  <img width="100%" src="https://skillicons.dev/icons?i=py,ts,rust,cpp,java,react,nextjs,tailwind,postgres,mysql,sqlite,docker,git,pytorch,threejs&theme=dark&perline=15" alt="Python, TypeScript, Rust, C++, Java, React, Next.js, Tailwind, PostgreSQL, MySQL, SQLite, Docker, Git, PyTorch and Three.js" />
+</p>
+
 ## Currently
 
 | | |
@@ -156,6 +176,8 @@ I'm happy to talk about internships, collaborations, or anything in the repos ab
 ---
 
 <div align="center">
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=90&color=gradient&section=footer" alt="" />
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ik123a/ik123a/output/github-contribution-grid-snake-dark.svg" />
