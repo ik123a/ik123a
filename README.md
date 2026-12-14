@@ -59,6 +59,20 @@ agenttest    ✓ published on PyPI
 kairon-cache ✓ published on PyPI
 ```
 
+## Buy the agent skills
+
+Ready-to-use standalone skills — install one into any SKILL.md-compatible agent, no API keys required except where noted.
+
+| Skill | Price | What you get |
+|---|---|---|
+| **[RankAce SEO & AI-Readiness Audit](https://ishaanova13.gumroad.com/l/rankace-seo-audit)** | **$13** | URL in → short prioritized fix list out, with page-level evidence. Technical SEO + AI-search readiness (robots.txt answer crawlers, sitemap, llms.txt, JSON-LD, SSR). [Agensi](https://www.agensi.io/skills/rankace-seo-ai-readiness-audit) |
+| **[TruePlumb AI Agent Safety Verifier](https://ishaanova13.gumroad.com/l/trueplumb-safety-verifier)** | **$15** | Deterministic COMPLIANT/VIOLATION verdicts on agent traces vs LTL policies, step-level counterexamples, 30-case guardrail score. Zero LLM calls. [Agensi](https://www.agensi.io/skills/trueplumb-ai-agent-safety-verifier) |
+| **[AgentTest Deterministic Agent Testing](https://ishaanova13.gumroad.com/l/agenttest-deterministic-qa)** | **$15** | pytest for agents — tool mocks, call/memory/output assertions, SQLite trace replay. $0 live API cost. [Agensi](https://www.agensi.io/skills/agenttest-deterministic-agent-testing) |
+| **[LogPolicySmith Policy Generator](https://ishaanova13.gumroad.com/l/logpolicysmith-policy-generator)** | **$15** | Agent logs (JSONL / VaultMind SQLite) → enforceable OPA Rego, CEL, YAML or VaultMind policy. Offline via Ollama. |
+| **[All-3 bundle](https://ishaanova13.gumroad.com/l/agent-skills-bundle-all-3)** | **$34** | RankAce + TruePlumb + AgentTest — $43 bought separately. |
+
+Free: install any of them from GitHub with `npx skills add ik123a/Rankace` (also `ik123a/trueplumb`, `ik123a/agenttest`) or from the [MCP Market storefront](https://mcpmarket.com/sellers/ik123a).
+
 ## Featured work
 
 | Project | What it is | Stack · proof |
